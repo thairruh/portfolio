@@ -20,7 +20,7 @@ export const projects = [
     {
         title: "Plantchi",
         description:
-            "A physical tamagotchi-style pet that lets you know when it's time to water your plant.",
+            "A physical tamagotchi-style pet that lets you know when it's time to water your plant. (My first hardware project!)",
         image: "/plantchi.png",
         color: "#a16f9d",
         technologies: [
