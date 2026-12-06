@@ -2,6 +2,56 @@
 
 export const projects = [
     {
+        title: "ReRoute",
+        description:
+            "An app that lets UCF students request and complete paid errands around campus.",
+        image: "/reroute.png",
+        color: "#a16f9d",
+        technologies: [
+            "Java",
+            "Android",
+            "Spring Boot",
+            "PostgreSQL",
+            "Firebase",
+        ],
+        link: "https://github.com/clyreh/reroute",
+        type: "code" as const,
+    },
+    {
+        title: "Plantchi",
+        description:
+            "A physical tamagotchi-style pet that lets you know when it's time to water your plant.",
+        image: "/plantchi.png",
+        color: "#a16f9d",
+        technologies: [
+            "ESP32 Devkit",
+            "Soil Moisture Sensor",
+            "ST7735 LCD Display",
+            "C++",
+        ],
+        link: "https://devpost.com/software/plantchi",
+        award: {
+            image: "/award.png",
+            text: "Judge's Award — Girls Who Code UCF Fall Showcase",
+        },
+        type: "code" as const,
+    },
+    {
+        title: "Hampter Run",
+        description:
+            "A game where you control a hamster using your webcam, dodging obstacles and fighting enemies!",
+        image: "/hampterrun.jpg",
+        color: "#a16f9d",
+        technologies: [
+            "Javascript",
+            "HTML 5 Canvas",
+            "CSS",
+            "MediaPipe",
+        ],
+        link: "https://hampter-run.vercel.app/",
+        type: "code" as const,
+    },
+    {
         title: "Knights Records",
         description:
             "Worked on the website for Knights Records, UCF's student-run mock record label.",
